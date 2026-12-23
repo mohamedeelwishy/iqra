@@ -1,13 +1,5 @@
 <div align="center">
-  <img src="اقرأ.jpeg" alt="إقرأ - Iqra Language Logo" width="200" height="200">
+  <img src="iqra.jpeg" alt="Iqra" width="200">
   
-  # إقرأ | Iqra
-  
-  **لغة برمجة عربية Native من الصفر**
+  # Iqra
 </div>
-
----
-
-### عن المشروع
-لغة برمجة عربية Native تُترجم مباشرة إلى لغة الآلة (Machine Code) وتستغل منطق واختصار اللغة العربية.
-
